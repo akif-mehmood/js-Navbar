@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Addict Navbar</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+   <!-- TOP NAVIGATION BAR -->
+  <nav class="navbar">
+    <!-- Logo Section -->
+    <div class="navbar-logo">
+      <a href="#"><span class="logoColor">Coding</span>Addict</a>
+    </div>
+
+    <!-- Desktop Navigation Links (hidden on mobile) -->
+    <ul class="navbar-links">
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <ul class="navbar-links social-icon-top">
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-linkedin"></i>
+      <i class="fa-brands fa-square-instagram"></i>
+      <i class="fa-brands fa-square-whatsapp"></i>
+    </ul>
+
+    <!-- Hamburger Menu Button (visible on mobile only) -->
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+  
+  <!-- SIDEBAR MENU (Mobile)-->
+  <aside class="sidebar" id="sidebar">
+    <!-- Sidebar Header with Close Button -->
+    <div class="sidebar-header">
+      <div class="navbar-logo">
+      <a href="#"><span class="logoColor">Coding</span>Addict</a>
+    </div>
+      <button class="close-btn" id="closeBtn" aria-label="Close menu"></button>
+    </div>
+
+    <!-- Sidebar Navigation Links -->
+    <ul class="sidebar-links">
+      <li><a href="#" class="active">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <ul class="sidebar-links social-icon">
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-linkedin"></i>
+      <i class="fa-brands fa-square-instagram"></i>
+      <i class="fa-brands fa-square-whatsapp"></i>
+    </ul>
+
+    <div class="developer">
+      <h2>Akif Mehmood</h2>
+    </div>
+  </aside>
+
+  
+
+    <script src="app.js"></script>
+</body>
+</html>
